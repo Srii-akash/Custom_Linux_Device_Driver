@@ -89,4 +89,14 @@ This project helped me understand:
 
 ## Author
 
+Screenshots: 
+
+<img width="1462" height="1017" alt="Code1 (1)" src="https://github.com/user-attachments/assets/55456139-ea2a-4495-ac63-15d677aedccd" />
+
+<img width="1915" height="1032" alt="Code2 (1)" src="https://github.com/user-attachments/assets/3fded4f6-5585-4971-bcf8-1f9e0f4aa5c6" />
+
+<img width="1912" height="995" alt="Input (1)" src="https://github.com/user-attachments/assets/477750b2-5f79-4b5b-8db3-8ef02c66fd28" />
+
+
+
 Akash Srivastava
